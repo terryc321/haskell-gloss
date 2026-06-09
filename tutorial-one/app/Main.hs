@@ -3,6 +3,8 @@ module Main (main) where
 import Graphics.Gloss
 
 
+{--
+-- version 6 
 window :: Display
 window = InWindow "Nice Window" (600, 600) (300, 300)
 
@@ -28,12 +30,10 @@ drawing = pictures [
   translate 0 160 $ poly ,
   circle 50 ,
   rotate 45 $ scale 0.1 0.1 $ text "hello world"]
-  
-                    
 
 main :: IO ()
 main = display window background drawing
-
+--}
 
 
 {--
